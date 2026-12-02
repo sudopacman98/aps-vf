@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APS I VF · IME</title>
+  <meta name="description" content="Site de estudos focado na Verificação Final (VF) de Análise e Projeto de Sistemas I do IME: resumos conceituais de OO, UML, Casos de Uso e Classes de Análise + Simulado cronometrado.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%231b1a17'/%3E%3Crect x='5' y='6' width='10' height='8' rx='1' fill='none' stroke='%23ece6d6' stroke-width='1.8'/%3E%3Crect x='17' y='18' width='10' height='8' rx='1' fill='none' stroke='%23f0743e' stroke-width='1.8'/%3E%3Cpath d='M15 10h6v8' fill='none' stroke='%23f0743e' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400..700;1,400&family=JetBrains+Mono:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try { var t = localStorage.getItem('aps:theme'); if (t) document.documentElement.dataset.theme = JSON.parse(t); } catch (e) {}</script>
+</head>
+<body>
+  <a class="skip" href="#app">Pular para o conteúdo</a>
+  <div class="shell">
+    <aside class="side" aria-label="Capítulos">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">◇</span>
+        <span class="brand-word">aps<em>vf</em></span>
+      </a>
+      <p class="brand-sub">APS I · IME · Aulas 03–06</p>
+      <nav id="chapters" class="chapters"></nav>
+      <p class="side-foot">Resumos conceituais + Simulado VF · progresso salvo neste navegador</p>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="topbtn icon-only menu" id="menubtn" type="button" aria-label="Abrir capítulos"><span class="ic" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 4h11M2.5 8h11M2.5 12h11"/></svg></span></button>
+        <button class="top-search" id="searchbtn" type="button"><span class="ic" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg></span><span class="ts-label">Buscar conceito, diagrama ou simulado</span><kbd>Ctrl K</kbd></button>
+        <span class="grow"></span>
+        <div class="miniplayer" id="miniplayer" hidden></div>
+        <button class="topbtn" id="timerbtn" type="button" aria-expanded="false" title="Timer de foco"><span class="ic" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="8" cy="9" r="5.5"/><path d="M8 9V6M6.5 1.5h3"/></svg></span><span id="timerlabel">Foco</span></button>
+        <button class="topbtn" id="musicbtn" type="button" aria-expanded="false" title="Música"><span class="ic" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M6 12V3l7-1.5V10"/><circle cx="4.5" cy="12" r="1.8"/><circle cx="11.5" cy="10.5" r="1.8"/></svg></span><span class="tb-label">Música</span></button>
+        <button class="topbtn icon-only" id="themebtn" type="button" title="Tema claro/escuro" aria-label="Alternar tema"><span class="ic" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11a5.5 5.5 0 0 0 0-11z" fill="currentColor" stroke="none"/></svg></span></button>
+      </header>
+      <main id="app" class="app" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
